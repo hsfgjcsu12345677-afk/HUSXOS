@@ -1,2 +1,31 @@
-# HUSXOS
-World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
+HUSX OS 🎮
+
+HUSX OS is an Arabic Android application with a modern gaming-inspired design.
+
+Features
+
+- 🎮 Gaming Dashboard
+- 🧮 Calculator
+- 📝 Notes
+- 📅 Calendar
+- ⏰ Clock
+- ✅ Task Manager
+- 🎯 Games
+- 🔄 Unit Converter
+
+Design
+
+- Dark gaming interface
+- RGB lighting effects
+- Modern UI
+- Arabic language support
+
+Platform
+
+Android
+
+Developer
+
+HUSXOS
+
+Version: 1.0.0
